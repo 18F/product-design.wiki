@@ -1,7 +1,7 @@
 **What is this?**
 This is where we've been collecting resources for visual designers and anyone who needs to use visual design resources at 18F.
 
-Someday, maybe it shouldn't be a GitHub repo, but for now it's a low-effort way to share resources publicly.
+We use Github to share resources publicly.
 
 **What we do**
 Product designers on the 18F experience design team collaborate with agency partners, product managers, other designers, and engineers to deliver user-centered and beautiful digital experiences for audiences both inside and outside of government.
