@@ -1,4 +1,3 @@
-
 ## **Style guides & pattern libraries**
 
 ### **18F Visual identity**
@@ -25,7 +24,7 @@
 
 ### **Login.gov**
 
-[Pattern library website](http://cg-06ab120d-836f-49a2-bc22-9dfb1585c3c6.s3-website-us-gov-west-1.amazonaws.com/site/18f/identity-style-guide/index.html)
+[Login Design System](https://design.login.gov/)
 
 [GitHub repository](https://github.com/18F/identity-style-guide)
 
