@@ -2,9 +2,9 @@
 
 ### **18F Visual identity**
 
-[Style guide website](https://brand.18f.gov/)
+[18F visual identity](https://brand.18f.gov/) — [GitHub repository](https://github.com/18F/brand)
 
-[GitHub repository](https://github.com/18F/brand)
+[18F UI style guide](https://18f.gsa.gov/styleguide/)
 
 ### **C2**
 
